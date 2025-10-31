@@ -1,0 +1,18 @@
+{
+  "iso_year": 2025,
+  "iso_week": 44,
+  "days": {
+    "2025-10-30": {
+      "date_iso": "2025-10-30",
+      "activities": [
+        {
+          "name": "running",
+          "duration_minutes": 40,
+          "calories_burned": 10.0
+        }
+      ],
+      "calories_intake": 0.0,
+      "sleep_hours": 0.0
+    }
+  }
+}
